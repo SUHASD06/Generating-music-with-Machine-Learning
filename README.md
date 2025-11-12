@@ -7,7 +7,7 @@
 
 ------------------------------------------------------------
 
-### 🧠 Project Overview  
+🧠 Project Overview  
 This project demonstrates **automatic music generation using Machine Learning**.  
 The goal is to **train a model on existing MIDI music files** so it can **learn musical patterns** and generate new melodies automatically.
 
@@ -16,7 +16,7 @@ Unlike deep learning models (like LSTMs), this approach uses **classical ML tech
 
 ------------------------------------------------------------
 
-## 🎯 Problem Statement  
+🎯 Problem Statement  
 To generate a sequence of musical notes automatically using a machine learning model trained on MIDI data.
 
 - Input: MIDI files containing note sequences  
@@ -24,7 +24,7 @@ To generate a sequence of musical notes automatically using a machine learning m
 
 ------------------------------------------------------------
 
-## 🎼 Dataset Description  
+🎼 Dataset Description  
 
 - The dataset consists of multiple `.mid` (MIDI) files.  
 - Each MIDI file contains note information such as:
@@ -38,7 +38,7 @@ Then we transform each song into a sequence of tuples:
 
 ------------------------------------------------------------
 
-## 🧩 Feature Engineering  
+🧩 Feature Engineering  
 
 Each short “window” of notes (e.g., 6–16 notes) is converted into a numerical feature vector using:
 - Pitch histogram: Frequency of each pitch (88-dim)
@@ -52,7 +52,7 @@ This transforms the problem into a supervised classification task.
 
 ------------------------------------------------------------
 
-## 🤖 Model – K-Nearest Neighbors (KNN)
+🤖 Model – K-Nearest Neighbors (KNN)
 
 - Algorithm: K-Nearest Neighbors  
 - Library: scikit-learn  
@@ -69,7 +69,7 @@ Working:
 
 ------------------------------------------------------------
 
-## ⚙️ Model Training  
+⚙️ Model Training  
 
 1. Split dataset: 85% training / 15% testing
 2. Normalize features using StandardScaler
@@ -79,7 +79,7 @@ Working:
 
 ------------------------------------------------------------
 
-## 🎶 Music Generation Workflow
+🎶 Music Generation Workflow
 
 1. Choose a seed sequence of notes (from dataset).  
 2. Extract features for the current window.  
@@ -90,7 +90,7 @@ Working:
 
 ------------------------------------------------------------
 
-## 📈 Results  
+📈 Results  
 
 - Top-1 Accuracy: ~78%  
 - Top-3 Accuracy: ~90%  
@@ -101,7 +101,7 @@ Working:
 
 ------------------------------------------------------------
 
-## 🧰 Tools & Libraries  
+🧰 Tools & Libraries  
 
 | Library | Purpose |
 |----------|----------|
@@ -115,7 +115,7 @@ Working:
 
 ------------------------------------------------------------
 
-## 🧭 Conclusion  
+🧭 Conclusion  
 
 This project successfully demonstrates how **machine learning can be used for creative AI tasks** such as music composition.  
 It shows that even simple algorithms like KNN can generate music when trained on properly extracted features from MIDI data.
